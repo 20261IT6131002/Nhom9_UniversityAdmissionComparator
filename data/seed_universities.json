@@ -1,0 +1,302 @@
+[
+  {
+    "_id": "university-of-melbourne",
+    "name": "University of Melbourne",
+    "short": "UM",
+    "aliases": [
+      "Melbourne",
+      "Unimelb"
+    ],
+    "country": "Úc",
+    "location": "Melbourne, Victoria, Úc",
+    "type": "Đại học Công lập",
+    "qs_rank": 13,
+    "website": "https://www.unimelb.edu.au",
+    "image_url": "",
+    "founded": 1853,
+    "students": 54000,
+    "acceptance_rate": 70.0,
+    "overview": "University of Melbourne là một trường đại học tại Úc. Thông tin tuyển sinh trong bộ dữ liệu này chỉ dùng để minh họa và kiểm thử.",
+    "currency": "USD",
+    "general": {
+      "gpa_min": 3.4,
+      "ielts_min": 6.5,
+      "ielts_note": "không kỹ năng < 6.0",
+      "sat_min": 1320,
+      "sat_note": "khuyến nghị",
+      "avg_tuition": 34000,
+      "deadline": "31/10 (Kỳ tháng 2) & 30/04 (Kỳ tháng 7)",
+      "required_docs": "Học bạ THPT/ĐH, Bằng IELTS/TOEFL, Bài luận cá nhân (SOP), Hộ chiếu"
+    },
+    "majors": [
+      {
+        "name": "Khoa học Máy tính & CNTT",
+        "faculty": "",
+        "gpa_min": 3.5,
+        "ielts_min": 6.5,
+        "ielts_note": "",
+        "sat_min": 1350,
+        "sat_note": "",
+        "tuition_per_year": 35500
+      },
+      {
+        "name": "Thương mại & Tài chính",
+        "faculty": "",
+        "gpa_min": 3.4,
+        "ielts_min": 6.5,
+        "ielts_note": "",
+        "sat_min": 1320,
+        "sat_note": "",
+        "tuition_per_year": 34000
+      },
+      {
+        "name": "Kỹ thuật Điện tử",
+        "faculty": "",
+        "gpa_min": 3.5,
+        "ielts_min": 6.5,
+        "ielts_note": "",
+        "sat_min": 1340,
+        "sat_note": "",
+        "tuition_per_year": 36000
+      },
+      {
+        "name": "Thiết kế & Kiến trúc",
+        "faculty": "",
+        "gpa_min": 3.3,
+        "ielts_min": 6.5,
+        "ielts_note": "",
+        "sat_min": 1280,
+        "sat_note": "",
+        "tuition_per_year": 32500
+      },
+      {
+        "name": "Y khoa",
+        "faculty": "",
+        "gpa_min": 3.8,
+        "ielts_min": 7.0,
+        "ielts_note": "",
+        "sat_min": 1450,
+        "sat_note": "",
+        "tuition_per_year": 52000
+      }
+    ],
+    "_sample_note": "Số liệu tổng quan, tuyển sinh chung và 5 ngành theo bảng tài liệu phân công. Mô tả, URL và tên viết tắt là dữ liệu bổ sung phục vụ demo; ảnh chưa có, để trống."
+  },
+  {
+    "_id": "university-of-toronto",
+    "name": "University of Toronto",
+    "short": "U of Toronto",
+    "aliases": [
+      "Toronto",
+      "UofT",
+      "U of T"
+    ],
+    "country": "Canada",
+    "location": "Toronto, Ontario, Canada",
+    "type": "Đại học Công lập",
+    "qs_rank": 25,
+    "website": "https://www.utoronto.ca",
+    "image_url": "",
+    "founded": 1827,
+    "students": 97000,
+    "acceptance_rate": 43.0,
+    "overview": "University of Toronto là một trường đại học tại Canada. Thông tin tuyển sinh trong bộ dữ liệu này chỉ dùng để minh họa và kiểm thử.",
+    "currency": "USD",
+    "general": {
+      "gpa_min": 3.5,
+      "ielts_min": 6.5,
+      "ielts_note": "",
+      "sat_min": 1400,
+      "sat_note": "",
+      "avg_tuition": 43000,
+      "deadline": "15/01 (minh họa)",
+      "required_docs": "Học bạ THPT/ĐH, Bằng IELTS/TOEFL, Bài luận cá nhân (SOP), Hộ chiếu"
+    },
+    "majors": [
+      {
+        "name": "Khoa học Máy tính & CNTT",
+        "faculty": "",
+        "gpa_min": 3.7,
+        "ielts_min": 6.5,
+        "ielts_note": "",
+        "sat_min": 1440,
+        "sat_note": "",
+        "tuition_per_year": 45000
+      },
+      {
+        "name": "Thương mại & Tài chính",
+        "faculty": "",
+        "gpa_min": 3.6,
+        "ielts_min": 6.5,
+        "ielts_note": "",
+        "sat_min": 1420,
+        "sat_note": "",
+        "tuition_per_year": 42000
+      }
+    ],
+    "_sample_note": "Từ tài liệu: quốc gia, loại hình, QS 25, 43%, 97000 sinh viên và điều kiện ngành CNTT. Các trường còn lại, tuyển sinh chung và ngành Tài chính là dữ liệu minh họa; ảnh chưa có."
+  },
+  {
+    "_id": "national-university-of-singapore",
+    "name": "National University of Singapore",
+    "short": "NUS",
+    "aliases": [
+      "NUS",
+      "NUS Singapore",
+      "Singapore"
+    ],
+    "country": "Singapore",
+    "location": "Singapore",
+    "type": "Đại học Công lập",
+    "qs_rank": 8,
+    "website": "https://www.nus.edu.sg",
+    "image_url": "",
+    "founded": 1905,
+    "students": 38000,
+    "acceptance_rate": 25.0,
+    "overview": "National University of Singapore là một trường đại học tại Singapore. Thông tin tuyển sinh trong bộ dữ liệu này chỉ dùng để minh họa và kiểm thử.",
+    "currency": "USD",
+    "general": {
+      "gpa_min": 3.5,
+      "ielts_min": 6.5,
+      "ielts_note": "",
+      "sat_min": 1350,
+      "sat_note": "",
+      "avg_tuition": 24000,
+      "deadline": "28/02 (minh họa)",
+      "required_docs": "Học bạ THPT/ĐH, Bằng IELTS/TOEFL, Bài luận cá nhân (SOP), Hộ chiếu"
+    },
+    "majors": [
+      {
+        "name": "Khoa học Máy tính & CNTT",
+        "faculty": "",
+        "gpa_min": 3.7,
+        "ielts_min": 6.5,
+        "ielts_note": "",
+        "sat_min": 1450,
+        "sat_note": "",
+        "tuition_per_year": 26000
+      },
+      {
+        "name": "Thương mại & Tài chính",
+        "faculty": "",
+        "gpa_min": 3.6,
+        "ielts_min": 6.5,
+        "ielts_note": "",
+        "sat_min": 1400,
+        "sat_note": "",
+        "tuition_per_year": 24000
+      }
+    ],
+    "_sample_note": "Chỉ tên trường và gợi ý NUS Singapore được xác định trong tài liệu. Toàn bộ số liệu, ngành và điều kiện tuyển sinh là minh họa chưa đối chiếu bản vẽ; ảnh chưa có."
+  },
+  {
+    "_id": "university-of-tokyo",
+    "name": "University of Tokyo",
+    "short": "UTokyo",
+    "aliases": [
+      "Tokyo",
+      "UTokyo",
+      "The University of Tokyo"
+    ],
+    "country": "Nhật Bản",
+    "location": "Tokyo, Nhật Bản",
+    "type": "Đại học Quốc gia",
+    "qs_rank": 32,
+    "website": "https://www.u-tokyo.ac.jp",
+    "image_url": "",
+    "founded": 1877,
+    "students": 28000,
+    "acceptance_rate": 34.0,
+    "overview": "University of Tokyo là một trường đại học tại Nhật Bản. Thông tin tuyển sinh trong bộ dữ liệu này chỉ dùng để minh họa và kiểm thử.",
+    "currency": "USD",
+    "general": {
+      "gpa_min": 3.4,
+      "ielts_min": 6.5,
+      "ielts_note": "",
+      "sat_min": 1350,
+      "sat_note": "",
+      "avg_tuition": 11000,
+      "deadline": "30/11 (minh họa)",
+      "required_docs": "Học bạ THPT/ĐH, Bằng IELTS/TOEFL, Bài luận cá nhân (SOP), Hộ chiếu"
+    },
+    "majors": [
+      {
+        "name": "Khoa học Máy tính & CNTT",
+        "faculty": "",
+        "gpa_min": 3.6,
+        "ielts_min": 6.5,
+        "ielts_note": "",
+        "sat_min": 1430,
+        "sat_note": "",
+        "tuition_per_year": 11800
+      },
+      {
+        "name": "Thương mại & Tài chính",
+        "faculty": "",
+        "gpa_min": 3.5,
+        "ielts_min": 6.5,
+        "ielts_note": "",
+        "sat_min": 1380,
+        "sat_note": "",
+        "tuition_per_year": 10500
+      }
+    ],
+    "_sample_note": "Từ tài liệu: quốc gia, loại hình, QS 32, 34%, 28000 sinh viên và điều kiện ngành CNTT. Các trường còn lại, tuyển sinh chung và ngành Tài chính là dữ liệu minh họa; ảnh chưa có."
+  },
+  {
+    "_id": "eth-zurich",
+    "name": "ETH Zurich",
+    "short": "ETH",
+    "aliases": [
+      "ETH",
+      "ETH Zürich",
+      "Zurich",
+      "Zürich"
+    ],
+    "country": "Thụy Sĩ",
+    "location": "Zurich, Thụy Sĩ",
+    "type": "Đại học Công lập",
+    "qs_rank": 7,
+    "website": "https://ethz.ch",
+    "image_url": "",
+    "founded": 1855,
+    "students": 25000,
+    "acceptance_rate": 27.0,
+    "overview": "ETH Zurich là một trường đại học tại Thụy Sĩ. Thông tin tuyển sinh trong bộ dữ liệu này chỉ dùng để minh họa và kiểm thử.",
+    "currency": "USD",
+    "general": {
+      "gpa_min": 3.6,
+      "ielts_min": 7.0,
+      "ielts_note": "",
+      "sat_min": null,
+      "sat_note": "",
+      "avg_tuition": 8000,
+      "deadline": "31/03 (minh họa)",
+      "required_docs": "Học bạ THPT/ĐH, Bằng IELTS/TOEFL, Bài luận cá nhân (SOP), Hộ chiếu"
+    },
+    "majors": [
+      {
+        "name": "Khoa học Máy tính & CNTT",
+        "faculty": "",
+        "gpa_min": 3.8,
+        "ielts_min": 7.0,
+        "ielts_note": "",
+        "sat_min": null,
+        "sat_note": "",
+        "tuition_per_year": 9000
+      },
+      {
+        "name": "Thương mại & Tài chính",
+        "faculty": "",
+        "gpa_min": 3.7,
+        "ielts_min": 7.0,
+        "ielts_note": "",
+        "sat_min": null,
+        "sat_note": "",
+        "tuition_per_year": 8500
+      }
+    ],
+    "_sample_note": "Chỉ tên trường được xác định trong tài liệu. Toàn bộ số liệu, ngành (kể cả Tài chính) và điều kiện tuyển sinh là minh họa chưa đối chiếu bản vẽ; ảnh chưa có."
+  }
+]
