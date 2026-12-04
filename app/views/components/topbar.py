@@ -45,17 +45,17 @@ class TopBar(tk.Frame):
                              ("chatbot", "Gợi ý Chatbot")):
             button = tb.Button(
                 nav, text=title, bootstyle="secondary link",
-                command=lambda name=route: controller.show_frame(name),
+                command=lambda name=route: controller.show_page(name),
             )
             button.pack(side="left", padx=5)
             self.tabs[route] = button
 
     def submit(self):
-        self.controller.show_frame("search", keyword=self.keyword.get().strip())
+        self.controller.show_page("search", keyword=self.keyword.get().strip())
 
     def clear(self):
         self.keyword.set("")
-        self.controller.show_frame("search", keyword=None)
+        self.controller.show_page("search", keyword=None)
 
     def set_error(self, message=""):
         self.error.configure(text=message)
@@ -69,7 +69,7 @@ class TopBar(tk.Frame):
         for name, button in self.tabs.items():
             button.configure(bootstyle="primary outline" if name == active else "secondary link")
         self.user_label.configure(text=username)
-        self.update_compare_badge()
+        self.controller.update_compare_badge()
 
-    def update_compare_badge(self):
-        self.tabs["compare"].configure(text=f"So sánh trường  {self.controller.compare_badge()}")
+    # def update_compare_badge(self):
+        # self.tabs["compare"].configure(text=f"So sánh trường  {self.controller.compare_badge()}")

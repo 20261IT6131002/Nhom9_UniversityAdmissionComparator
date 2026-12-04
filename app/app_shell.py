@@ -182,7 +182,12 @@
 
 import tkinter as tk
 from tkinter import ttk
+import ttkbootstrap as tb
 from importlib import import_module
+from app.views.components.topbar import TopBar
+from app.services import search_service
+from app.services import detail_service
+from app.services import compare_service
 
 from app import session, messages
 
@@ -204,15 +209,25 @@ class AppShell(ttk.Frame):
         self.current_page = None
         self.compare_count = 0
 
+        self.topbar = TopBar(self, self)
+        self.topbar.pack(side="top", fill="x")
+        
         self.container = ttk.Frame(self)
         self.container.pack(fill="both", expand=True)
+
+        self.pack(fill="both", expand=True)
+        self.search_service = search_service
+        self.detail_service = detail_service
+        self.compare_service = compare_service
 
         self.pack(fill="both", expand=True)
 
         master.title("UniCompare")
         master.minsize(900, 600)
+        
+        self.after_idle(self.show_page, "auth")
 
-        self.show_page("auth")
+        # self.show_page("auth")
 
     def _load_page(self, name):
         module_name, class_name = self.PAGE_CLASSES[name]
@@ -250,6 +265,14 @@ class AppShell(ttk.Frame):
 
         page.tkraise()
         self.current_page = name
+        if name in {"search", "detail", "compare", "chatbot"}:
+            user = session.current_user or {}
+            self.topbar.refresh(name, user.get("username", ""))
+
+            if not self.topbar.winfo_manager():
+                self.topbar.pack(side="top", fill="x", before=self.container)
+        else:
+            self.topbar.pack_forget()
 
         if hasattr(page, "refresh"):
             page.refresh(**kwargs)
@@ -296,3 +319,33 @@ class AppShell(ttk.Frame):
             "toast": "success",
             "message": messages.LOGOUT_SUCCESS
         })
+
+    def compare_button(self, parent, uni_id):
+        button = tb.Button(parent, bootstyle="secondary outline")
+
+        def refresh_button():
+            selected = self.compare_service.is_selected(uni_id)
+            button.configure(
+                text="✓ Đã thêm vào so sánh" if selected else "Thêm vào so sánh",
+                bootstyle="success outline" if selected else "secondary outline",
+            )
+
+        def add_to_compare():
+            result = self.compare_service.add(uni_id)
+            self.notify(result)
+            self.update_compare_badge()
+            refresh_button()
+
+        button.configure(command=add_to_compare)
+        refresh_button()
+        return button
+
+    def update_compare_badge(self):
+        self.compare_count = self.compare_service.count()
+        if hasattr(self, "topbar"):
+            button = self.topbar.tabs.get("compare")
+            if button:
+                button.configure(
+                    text=f"So sánh trường ({self.compare_service.badge_text()})"
+                )
+        return self.compare_count

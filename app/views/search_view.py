@@ -73,7 +73,7 @@ class SearchPage(tk.Frame):
         for item in self.controller.search_service.quick_suggestions():
             tb.Button(
                 suggestions, text=item["label"], bootstyle="secondary outline",
-                command=lambda term=item["keyword"]: self.controller.show_frame("search", keyword=term),
+                command=lambda term=item["keyword"]: self.controller.show_page("search", keyword=term),
             ).pack(side="left", padx=(6, 0))
 
     def _empty(self, message):
@@ -114,7 +114,7 @@ class SearchPage(tk.Frame):
         actions.pack(anchor="w")
         tb.Button(
             actions, text="Xem chi tiết", bootstyle="primary",
-            command=lambda: self.controller.show_frame(
+            command=lambda: self.controller.show_page(
                 "detail", university_id=uni_id, return_keyword=self.keyword,
             ),
         ).pack(side="left", padx=(0, 8))

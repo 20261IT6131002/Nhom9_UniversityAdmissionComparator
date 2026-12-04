@@ -230,7 +230,17 @@ class AuthPage(tk.Frame):
         self.password.set_error(
             "" if self.password.get() else "Vui lòng nhập mật khẩu."
         )
-
+        
+        result = auth_service.login(self.email.get().strip(), self.password.get())
+        # print(result)
+        self.controller.notify(result)
+        if not result["ok"]:
+            return
+        user = result.get("data") or {}
+        destination = "admin" if user.get("role") == "admin" else "search"
+        print(destination)
+        self.controller.show_page(destination)
+        
     def _form_note(self, text):
         tb.Label(
             self.form, text=text, background=theme.SURFACE,

@@ -62,7 +62,7 @@ class DetailPage(tk.Frame):
         row.pack(fill="x", pady=(0, 12))
         tb.Button(
             row, text="← Quay lại tìm kiếm", bootstyle="secondary link",
-            command=lambda: self.controller.show_frame("search", keyword=self.return_keyword),
+            command=lambda: self.controller.show_page("search", keyword=self.return_keyword),
         ).pack(side="left")
         picker = tb.Combobox(row, values=[name for _, name in options], state="readonly", width=31)
         picker.pack(side="right")
@@ -74,7 +74,7 @@ class DetailPage(tk.Frame):
         def choose(_event):
             index = picker.current()
             if index >= 0:
-                self.controller.show_frame(
+                self.controller.show_page(
                     "detail", university_id=options[index][0], return_keyword=self.return_keyword,
                 )
 
@@ -204,5 +204,5 @@ class DetailPage(tk.Frame):
             self._label(card, value, size=13, bold=True, wrap=265).pack(anchor="w")
         tb.Button(
             card, text="Hỏi Chatbot về trường này", bootstyle="primary outline",
-            command=lambda: self.controller.show_frame("chatbot", university_id=self.university_id),
+            command=lambda: self.controller.show_page("chatbot", university_id=self.university_id),
         ).pack(fill="x", pady=(12, 0))
