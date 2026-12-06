@@ -223,22 +223,24 @@ class AuthPage(tk.Frame):
         ).pack(fill="x", pady=(theme.SPACE_SM, 0))
 
     def _submit_login(self):
-        # Kiểm tra hiển thị lỗi khi chạy thử giao diện.
-        self.email.set_error(
-            "" if self.email.get().strip() else "Vui lòng nhập Gmail."
+        if not self._has_auth_service():
+            return
+
+        email = self.email.get().strip()
+        password = self.password.get()
+        result = auth_service.login(email, password)
+        self._show_field_errors(
+            {"email": self.email, "password": self.password},
+            result.get("errors", {}),
         )
-        self.password.set_error(
-            "" if self.password.get() else "Vui lòng nhập mật khẩu."
-        )
-        
-        result = auth_service.login(self.email.get().strip(), self.password.get())
-        # print(result)
         self.controller.notify(result)
         if not result["ok"]:
             return
+
+        if self.remember.get():
+            auth_service.remember_email(email)
         user = result.get("data") or {}
         destination = "admin" if user.get("role") == "admin" else "search"
-        print(destination)
         self.controller.show_page(destination)
         
     def _form_note(self, text):

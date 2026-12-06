@@ -308,9 +308,6 @@ class AppShell(ttk.Frame):
         toast.place(relx=0.98, rely=0.02, anchor="ne")
         self.after(3000, toast.destroy)
 
-    def update_compare_badge(self):
-        return self.compare_count
-
     def logout(self):
         session.logout()
         self.show_page("auth")
