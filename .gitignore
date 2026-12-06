@@ -4,4 +4,5 @@ __pycache__/
 *.pyc
 .remember.json
 
-.idea/ .vscode/settings.json
+.idea/
+.vscode/settings.json

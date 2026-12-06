@@ -1,7 +1,7 @@
-
 import tkinter as tk
 from tkinter import messagebox
 
+from app import theme
 from app.app_shell import AppShell
 from app.db import check_connection, close_connection
 
@@ -18,13 +18,14 @@ def main():
             "- Kết nối Internet\n"
             "- Chuỗi MONGO_URI trong file .env\n"
             "- IP Access List trên MongoDB Atlas",
-            parent=root
+            parent=root,
         )
         close_connection()
         root.destroy()
         return
 
     root.deiconify()
+    theme.configure_styles(root)
 
     try:
         AppShell(root)
