@@ -456,7 +456,8 @@ def _country_names(universities, normalized_names):
 
 
 def _merge_profile(context, found, parsed, universities):
-    profile = dict(context["profile"])
+    # Từ 2 thông tin trở lên = hồ sơ mới; chỉ 1 thông tin = bổ sung hồ sơ cũ.
+    profile = {} if len(found) >= 2 else dict(context["profile"])
     profile.update(found)
 
     if parsed["majors"]:

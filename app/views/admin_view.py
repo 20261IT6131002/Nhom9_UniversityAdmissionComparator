@@ -1,6 +1,7 @@
 """Admin university management view owned by P2 (FE-B)."""
 
 from io import BytesIO
+import queue
 import threading
 import tkinter as tk
 from tkinter import ttk
@@ -38,12 +39,14 @@ class AdminPage(ttk.Frame):
         self._photo_refs = []
         self._image_bytes_cache = {}
         self._render_generation = 0
+        self._thumb_queue = queue.Queue()
 
         self.root_frame = tk.Frame(self, bg=ui.BG)
         self.root_frame.pack(fill="both", expand=True)
 
         self._build_topbar()
         self._build_body()
+        self._drain_thumbnail_queue()        
 
     def _build_topbar(self):
         bar = tk.Frame(
@@ -598,10 +601,21 @@ class AdminPage(ttk.Frame):
             except (OSError, URLError, ValueError):
                 raw_bytes = None
             self._image_bytes_cache[url] = raw_bytes
-            if raw_bytes and self.winfo_exists():
-                self.after(0, lambda: self._apply_thumbnail(label, raw_bytes, generation))
+            if raw_bytes:
+                self._thumb_queue.put((label, raw_bytes, generation))
 
         threading.Thread(target=worker, daemon=True).start()
+
+    def _drain_thumbnail_queue(self):
+        try:
+            while True:
+                label, raw_bytes, generation = self._thumb_queue.get_nowait()
+                self._apply_thumbnail(label, raw_bytes, generation)
+        except queue.Empty:
+            pass
+
+        if self.winfo_exists():
+            self.after(150, self._drain_thumbnail_queue)
 
     def _apply_thumbnail(self, label, raw_bytes, generation):
         if generation != self._render_generation or not label.winfo_exists():

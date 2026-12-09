@@ -49,9 +49,9 @@ NEW_PASSWORD_CONFIRM_MISMATCH = "Mật khẩu xác nhận không khớp."
 RESET_UPDATE_FAILED = "Không thể cập nhật mật khẩu. Vui lòng thử lại."
 
 
-SEARCH_EMPTY_KEYWORD = "Vui lòng nhập từ khóa tìm kiếm."
-SEARCH_INVALID_KEYWORD = "Từ khóa chứa ký tự không hợp lệ. Vui lòng thử lại."
-SEARCH_NO_RESULTS = "Không tìm thấy trường nào phù hợp với '{keyword}'."
+SEARCH_EMPTY_KEYWORD = "Vui lòng nhập tên trường, quốc gia hoặc ngành học để tìm kiếm."
+SEARCH_INVALID_KEYWORD = "Từ khóa tìm kiếm chứa ký tự không hợp lệ."
+SEARCH_NO_RESULTS = "Không tìm thấy kết quả phù hợp cho '{keyword}'. Hãy thử từ khóa khác hoặc chọn gợi ý nhanh bên dưới."
 SEARCH_FOUND = "Tìm thấy {count} trường phù hợp với '{keyword}'."
 
 # ===== SO SÁNH (P4 đề xuất, chữ lấy theo bản vẽ) =====

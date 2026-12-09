@@ -3,11 +3,25 @@
 So sánh thông tin đầu vào của các trường đại học nước ngoài.
 Python + Tkinter + MongoDB (Atlas).
 
-## Trạng thái
+## Cài đặt và chạy
 
-Repo mới có cây thư mục rỗng. P3 sẽ tạo Pull Request khung đầu tiên (khung dự án,
-bản tạm của mọi hàm, dữ liệu mẫu, hướng dẫn cài đặt và chạy) và README này sẽ được
-cập nhật sau khi PR đó được merge.
+1. Cài Python 3.10 trở lên.
+2. Cài thư viện: `pip install -r requirements.txt`
+3. Copy `.env.example` thành `.env` rồi điền `MONGO_URI` (chuỗi kết nối Atlas của nhóm),
+   `MONGO_DB_NAME`, `ADMIN_EMAIL`, `ADMIN_PASSWORD` (6–50 ký tự).
+4. Nạp dữ liệu mẫu (chỉ P3 chạy trên database chung): `python scripts/seed.py`
+5. Chạy ứng dụng: `python main.py`
+
+Kiểm thử service: `python scripts/try_p3.py`, `python scripts/try_p4.py`
+(đặt `MONGO_DB_NAME` riêng, ví dụ `unicompare_p3`, `unicompare_p4`).
+
+Tài khoản quản trị là `ADMIN_EMAIL` / `ADMIN_PASSWORD` trong `.env`.
+Người dùng thường tự đăng ký trên màn Đăng ký.
+
+## Lưu ý về dữ liệu
+
+Số liệu trong `data/seed_universities.json` là dữ liệu mẫu. Melbourne, Toronto, Tokyo theo
+bản vẽ; NUS và ETH Zurich là số minh họa, không phải số liệu tuyển sinh chính thức.
 
 Yêu cầu chi tiết và phân công nằm trong thư mục `docs/`.
 
